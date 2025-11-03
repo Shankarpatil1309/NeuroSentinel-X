@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --color-primary: #00D4FF; /* electric-blue */
+    --color-primary-foreground: #0F1419; /* rich-charcoal */
+    --color-secondary: #0A1628; /* deep-navy */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    --color-accent: #FFB800; /* amber */
+    --color-accent-foreground: #0F1419; /* rich-charcoal */
+    
+    /* Background Colors */
+    --color-background: #0F1419; /* rich-charcoal */
+    --color-foreground: #FFFFFF; /* white */
+    --color-surface: #1A2332; /* elevated-surface */
+    --color-surface-foreground: #FFFFFF; /* white */
+    
+    /* UI Element Colors */
+    --color-card: #1A2332; /* elevated-surface */
+    --color-card-foreground: #FFFFFF; /* white */
+    --color-popover: #1A2332; /* elevated-surface */
+    --color-popover-foreground: #FFFFFF; /* white */
+    --color-muted: #0A1628; /* deep-navy */
+    --color-muted-foreground: #94A3B8; /* blue-gray-400 */
+    
+    /* Interactive Colors */
+    --color-border: rgba(255, 255, 255, 0.1); /* white-10 */
+    --color-input: #1A2332; /* elevated-surface */
+    --color-ring: rgba(0, 212, 255, 0.3); /* electric-blue-30 */
+    
+    /* Status Colors */
+    --color-success: #2ED573; /* vibrant-green */
+    --color-success-foreground: #0F1419; /* rich-charcoal */
+    --color-warning: #FFB800; /* amber */
+    --color-warning-foreground: #0F1419; /* rich-charcoal */
+    --color-error: #FF4757; /* critical-red */
+    --color-error-foreground: #FFFFFF; /* white */
+    --color-destructive: #FF4757; /* critical-red */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Text Colors */
+    --color-text-primary: #FFFFFF; /* white */
+    --color-text-secondary: #94A3B8; /* blue-gray-400 */
+    
+    /* Shadow Variables */
+    --shadow-primary: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-modal: 0 4px 16px rgba(0, 0, 0, 0.4);
+    
+    /* Border Radius */
+    --radius: 0.5rem;
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  /* Typography */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  body, p, span, div {
+    font-family: 'Inter', sans-serif;
+  }
+  
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+@layer components {
+  /* Custom shadow utilities */
+  .shadow-primary {
+    box-shadow: var(--shadow-primary);
+  }
+  
+  .shadow-modal {
+    box-shadow: var(--shadow-modal);
+  }
+  
+  /* Animation utilities */
+  .transition-security {
+    transition: all 200ms ease-out;
+  }
+  
+  .transition-hover {
+    transition: all 150ms ease-in-out;
+  }
+  
+  /* Border utilities */
+  .border-subtle {
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  
+  .border-active {
+    border-color: rgba(0, 212, 255, 0.3);
+  }
+}

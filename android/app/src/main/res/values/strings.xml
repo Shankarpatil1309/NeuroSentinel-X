@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">NeuroSentinel</string>
+    <string name="title_activity_main">NeuroSentinel</string>
+    <string name="package_name">com.shankar.neurosentinel</string>
+    <string name="custom_url_scheme">com.shankar.neurosentinel</string>
+</resources>
